@@ -12,7 +12,7 @@ Each day has its own folder:
 
 ```text
 DayN/
-├─ input.txt
+├─ input.txt // This will be your input
 ├─ part1.js
 └─ part2.js
 ```
@@ -22,3 +22,4 @@ DayN/
 | Day | Part 1                    | Part 2                    |
 | --- | ------------------------- | ------------------------- |
 | 1   | [part1.js](Day1/part1.js) | [part2.js](Day1/part2.js) |
+| 2   | [part1.js](Day2/part1.js) | [part2.js](Day2/part2.js) |
