@@ -23,3 +23,4 @@ DayN/
 | --- | ------------------------- | ------------------------- |
 | 1   | [part1.js](Day1/part1.js) | [part2.js](Day1/part2.js) |
 | 2   | [part1.js](Day2/part1.js) | [part2.js](Day2/part2.js) |
+| 3   | [part1.js](Day3/part1.js) | [part2.js](Day3/part2.js) |
